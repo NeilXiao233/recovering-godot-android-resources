@@ -1,0 +1,4 @@
+interface:
+  display_name: "Recovering Godot Android Resources"
+  short_description: "Recover packaged Godot Android game resources"
+  default_prompt: "Use $recovering-godot-android-resources to recover packaged resources from this authorized APK or XAPK with reproducible evidence and validation."
