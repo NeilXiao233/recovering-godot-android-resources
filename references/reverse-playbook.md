@@ -128,7 +128,7 @@ Evidence strength, strongest first:
 4. Successful parsing plus native checksum/integrity validation across independent samples.
 5. Plausible strings, entropy, filenames, or one visually convincing output.
 
-Items 4-5 alone should not establish key provenance. A key candidate must be shown reaching key setup and should validate at least two independent encrypted artifacts or a directory-integrity mechanism.
+Items 4-5 alone should not establish key provenance. In an authorized recovery or defensive assessment, extracting the actual key is allowed when its setup/derivation or controlled decrypt boundary is proven. A key candidate must be shown reaching key setup and should validate at least two independent encrypted artifacts or a directory-integrity mechanism. Keep recovered secrets local and redact them from public reports and repositories.
 
 ### ARM64 static tracing
 
